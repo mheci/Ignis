@@ -24,7 +24,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: 22
+          node-version: 22.24.0
       - run: node build.js
       - run: node --check ignis.user.js
       - name: Verify committed build is current
@@ -69,7 +69,7 @@ jobs:
           fetch-depth: 0
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: 22
+          node-version: 22.24.0
       - run: node build.js
       - run: node --check ignis.user.js
       - name: Publish or verify the immutable stable asset
